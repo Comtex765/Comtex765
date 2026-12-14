@@ -1,4 +1,4 @@
-[English](https://github.com/Fendrar/Comtex765#readme) | Español
+[English](https://github.com/Fendrar/Fendrar#readme) | Español
 
 # Hola, soy Fernando
 

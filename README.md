@@ -1,4 +1,4 @@
-English | [Español](https://github.com/Fendrar/Comtex765/blob/master/README.es.md)
+English | [Español](https://github.com/Fendrar/Fendrar/blob/master/README.es.md)
 
 # Hey, I'm Fernando
 
