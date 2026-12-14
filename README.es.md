@@ -1,4 +1,4 @@
-[English](https://github.com/Comtex765/Comtex765#readme) | Español
+[English](https://github.com/Fendrar/Comtex765#readme) | Español
 
 # Hola, soy Fernando
 
@@ -15,9 +15,9 @@ Python, SQL y PySpark son mi pan de cada día. Alrededor: Databricks, AWS (Glue,
 - **Pipelines de reportes financieros mensuales** para una asociación de cooperativas de ahorro y crédito, construidos durante mi último año en la universidad.
 
 ## Proyectos personales
-- [**FotoMix**](https://github.com/Comtex765/FotoMix): el widget de Fotos de Apple solo deja elegir un álbum, así que hice un widget para macOS que mezcla fotos de toda tu biblioteca o de los álbumes que elijas. Swift + WidgetKit.
-- [**whatsapp_tickets**](https://github.com/Comtex765/whatsapp_tickets): un bot de WhatsApp que te guía para registrarte, reservar y pagar tickets en una conversación natural. Hecho con FastAPI.
-- [**comedor**](https://github.com/Comtex765/comedor): un sistema de reservas para el comedor de la ESPOCH, de mis tiempos de universidad. API REST con menús, tarjetas prepago y tickets con QR enviados por correo.
+- [**FotoMix**](https://github.com/Fendrar/FotoMix): el widget de Fotos de Apple solo deja elegir un álbum, así que hice un widget para macOS que mezcla fotos de toda tu biblioteca o de los álbumes que elijas. Swift + WidgetKit.
+- [**whatsapp_tickets**](https://github.com/Fendrar/whatsapp_tickets): un bot de WhatsApp que te guía para registrarte, reservar y pagar tickets en una conversación natural. Hecho con FastAPI.
+- [**comedor**](https://github.com/Fendrar/comedor): un sistema de reservas para el comedor de la ESPOCH, de mis tiempos de universidad. API REST con menús, tarjetas prepago y tickets con QR enviados por correo.
 
 Gran parte de mi trabajo está en repositorios privados, pero con gusto hablo de él.
 
