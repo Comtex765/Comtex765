@@ -2,7 +2,7 @@ English | [Español](https://github.com/Fendrar/Fendrar/blob/master/README.es.md
 
 # Hey, I'm Fernando
 
-I'm a data & software engineer from Ecuador, now living in Madrid while I study an **MSc in Big Data, Data Science & AI** at Universidad Complutense de Madrid.
+I'm a data & software engineer from Ecuador, now living in Madrid while I study a **Master's in Big Data, Data Science and AI** at Universidad Complutense de Madrid.
 
 My day-to-day is taking messy data from lots of different places and turning it into something clean, reliable and actually useful: warehouses, data lakes and pipelines on AWS, GCP and Azure. Lately I've been getting more and more curious about **MLOps**, so that's where I'm heading next.
 
@@ -22,4 +22,4 @@ Python, SQL and PySpark are my daily bread. Around them: Databricks, AWS (Glue, 
 A lot of my work lives in private repositories, but I'm always happy to talk about it.
 
 ## Let's chat
-Data engineering, MLOps, a good pipeline war story, or anything in between: I'd love to hear from you. The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/fernando-novillo-aguirre-9b2023171/).
+Data engineering, MLOps, a good pipeline war story, or anything in between: I'd love to hear from you. The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/fernando-novillo-aguirre-9b2023171/), and there's more about me at [novillo.dev](https://novillo.dev).

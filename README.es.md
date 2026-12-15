@@ -22,4 +22,4 @@ Python, SQL y PySpark son mi pan de cada día. Alrededor: Databricks, AWS (Glue,
 Gran parte de mi trabajo está en repositorios privados, pero con gusto hablo de él.
 
 ## Hablemos
-Ingeniería de datos, MLOps, una buena historia de pipelines que se rompen, o lo que sea: me encantará leerte. Lo más fácil es por [LinkedIn](https://www.linkedin.com/in/fernando-novillo-aguirre-9b2023171/).
+Ingeniería de datos, MLOps, una buena historia de pipelines que se rompen, o lo que sea: me encantará leerte. Lo más fácil es por [LinkedIn](https://www.linkedin.com/in/fernando-novillo-aguirre-9b2023171/), y tienes más sobre mí en [novillo.dev](https://novillo.dev).
