@@ -17,6 +17,12 @@ Python, SQL and PySpark are my daily bread. Around them: Databricks, AWS (Glue, 
 - **A SQL-to-PySpark migration** for a large Latin American company, running on AWS Glue and Step Functions, with S3 as staging and Redshift at the end.
 - **Monthly financial report pipelines** for an association of savings and credit cooperatives, built during my last year at university.
 
+## Personal data projects (private)
+These live in private repositories because they're tools I built for my own use, but I'm happy to walk you through them.
+- **PhotoProcessing**: a pipeline that consolidates my photo library into iCloud Photos. It imports from Drive, converts RAW to JPEG and has a small web app on top. Python. In daily use.
+- **Musimantic**: a lyrics library that separates the voice from songs, transcribes it with Whisper and lets me search lyrics by meaning (semantic search). Work in progress.
+- **LinkStats**: personal stats for LinkedIn's daily games, predicting my daily times from screen recordings. Python. Work in progress.
+
 ## Side projects you can peek at
 - [**FotoMix**](https://github.com/Fendrar/FotoMix): Apple's Photos widget only lets you pick one album, so I built a macOS widget that mixes photos from your whole library or any albums you choose. Swift + WidgetKit.
 - [**FotoSwipe**](https://github.com/Fendrar/FotoSwipe): an iPhone app (iOS 26) that sorts your new photos into albums by swiping, with album suggestions made by on-device AI. Swift. Work in progress.
