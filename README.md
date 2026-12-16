@@ -10,7 +10,7 @@ I'm a data and software engineer from Ecuador. I live in Madrid, where I'm doing
 I work with data: bringing it together from different sources and turning it into something clean and reliable, using warehouses, data lakes and pipelines on AWS, GCP and Azure. Right now I'm moving toward **MLOps**.
 
 ## What I work with
-Python, SQL and PySpark, plus Databricks, AWS (Glue, Step Functions, S3, Redshift), GCP, Azure, Airflow, SingleStore, PostgreSQL, FastAPI and Power BI. In my free time I also build macOS and iOS apps in Swift.
+Python, SQL and PySpark, plus Databricks, AWS (Glue, Step Functions, S3, Redshift), GCP, Azure, Airflow, SingleStore, PostgreSQL, FastAPI and Power BI. In my free time I solve Rubik's cubes, unwind, and focus on development in the Apple world and the web.
 
 ## Personal data projects
 These are in private repositories because I made them for my own use.
