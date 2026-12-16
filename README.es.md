@@ -17,7 +17,7 @@ Python, SQL y PySpark son mi pan de cada día. Alrededor: Databricks, AWS (Glue,
 - **Una migración de SQL a PySpark** para una gran empresa latinoamericana, con AWS Glue y Step Functions, S3 como staging y Redshift al final.
 - **Pipelines de reportes financieros mensuales** para una asociación de cooperativas de ahorro y crédito, construidos durante mi último año en la universidad.
 
-## Proyectos de datos personales (privados)
+## Proyectos de datos personales
 Están en repositorios privados porque son herramientas que hice para mi propio uso, pero con gusto te los explico.
 - **PhotoProcessing**: un pipeline que consolida mi biblioteca de fotos en Fotos de iCloud. Importa desde Drive, convierte RAW a JPEG y tiene una pequeña app web encima. Python. En uso diario.
 - **Musimantic**: una biblioteca de letras que separa la voz de las canciones, la transcribe con Whisper y me deja buscar letras por significado (búsqueda semántica). En desarrollo.
