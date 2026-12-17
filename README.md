@@ -7,7 +7,7 @@ English | [Español](https://github.com/Fendrar/Fendrar/blob/master/README.es.md
 
 I'm a data engineer from Ecuador, now focused on getting machine learning models into production. I live in Madrid, where I'm doing a **Master's in Big Data, Data Science and AI** at Universidad Complutense de Madrid.
 
-I come from building pipelines, data warehouses and cloud migrations on AWS, GCP and Azure. Now I want to work where models meet real users: deployment, APIs, monitoring and the data behind them. **I'm looking for ML Engineer, MLOps or Forward Deployed Engineer roles.**
+I come from building pipelines, data warehouses and cloud migrations on AWS, GCP and Azure. Now I want to work where models meet real users: deployment, APIs, monitoring and the data behind them, and working closely with teams to turn their problems into solutions that work. **I'm interested in MLOps, ML Engineer and Forward Deployed Engineer roles.**
 
 ## What I work with
 - **ML and production:** scikit-learn, FastAPI, Docker, GitHub Actions, Whisper, embeddings, RAG and the Claude API.
