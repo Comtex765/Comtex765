@@ -7,7 +7,7 @@
 
 Soy ingeniero de datos, de Ecuador, y ahora me centro en llevar modelos de machine learning a producción. Vivo en Madrid, donde estoy cursando el **Máster en Big Data, Data Science e Inteligencia Artificial** en la Universidad Complutense de Madrid.
 
-Vengo de construir pipelines, data warehouses y migraciones a la nube en AWS, GCP y Azure. Ahora quiero trabajar donde los modelos llegan a usuarios reales: despliegue, APIs, monitorización y los datos que hay detrás. **Busco trabajo como ML Engineer, MLOps o Forward Deployed Engineer.**
+Vengo de construir pipelines, data warehouses y migraciones a la nube en AWS, GCP y Azure. Ahora quiero trabajar donde los modelos llegan a usuarios reales: despliegue, APIs, monitorización y los datos que hay detrás, y trabajar de cerca con equipos para convertir sus problemas en soluciones que funcionen. **Me interesan los puestos de MLOps, ML Engineer y Forward Deployed Engineer.**
 
 ## Con qué trabajo
 - **ML y producción:** scikit-learn, FastAPI, Docker, GitHub Actions, Whisper, embeddings, RAG y la API de Claude.
